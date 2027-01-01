@@ -117,6 +117,17 @@ body {
     border-radius: 12px;
 }
 
+/* Footer styles */
+.site-footer {
+    margin-top: 48px;
+    padding: 16px 20px;
+    text-align: center;
+    color: #ffffff;
+    background-color: #302d3c;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
 @media (max-width: 768px) {
     body {
         padding: 25px 5%;
